@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/ZeamMoney/.github/blob/main/SECURITY.md
+    about: Do not open a public issue for security vulnerabilities. Follow the responsible disclosure process instead.
+  - name: Developer support
+    url: mailto:developers@zeam.app
+    about: For integration questions, onboarding help, or general developer support.
+  # TODO: Add community forum or Discord link when available
