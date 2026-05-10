@@ -1,18 +1,16 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://zeam.money/zeam-logo-white.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://zeam.money/zeam-logo-dark.svg">
-  <img alt="Zeam" src="https://zeam.money/zeam-logo-dark.svg" width="160">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.sanity.io/images/wke07u7a/production/ff8fd70849282ffb843b0c8e7238f7165d6c19e7-942x272.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.sanity.io/images/wke07u7a/production/ad66b7946885dede8c4242eff110ae102d65bc27-1255x363.png">
+  <img alt="Zeam" src="https://cdn.sanity.io/images/wke07u7a/production/ad66b7946885dede8c4242eff110ae102d65bc27-1255x363.png" width="160">
 </picture>
-
-<!-- TODO: Replace logo srcset URLs with final hosted asset paths -->
 
 ### Programmable money infrastructure.
 
 **API-first financial technology for cross-border payments, wallets, and multi-rail connectivity.**
 
-[Documentation](https://docs.zeam.app) · [API Reference](https://docs.zeam.app/api-reference) · [Status](https://status.zeam.app)
+[Documentation](https://zeam-api.md) · [API Reference](https://zeam-api.md/api-reference) · [Status (coming soon)](https://zeam-api.md)
 
 <!-- TODO: Confirm documentation and status page URLs before making public -->
 
@@ -53,13 +51,13 @@ All SDKs handle authentication lifecycle, token refresh, error classification, a
 
 <!-- TODO: Confirm all links before making public -->
 
-| Resource | Link |
-| --- | --- |
-| Documentation | [docs.zeam.app](https://docs.zeam.app) |
-| API reference | [docs.zeam.app/api-reference](https://docs.zeam.app/api-reference) |
-| Quickstart guide | [docs.zeam.app/quickstart](https://docs.zeam.app/quickstart) |
-| Status page | [status.zeam.app](https://status.zeam.app) |
-| Security policy | [SECURITY.md](https://github.com/ZeamMoney/.github/blob/main/SECURITY.md) |
+| Resource | Link                                                                        |
+| --- |-----------------------------------------------------------------------------|
+| Documentation | [zeam-api.md](https://zeam-api.md)                                          |
+| API reference | [zeam-api.md/api-reference](https://zeam-api.md/api-reference/introduction) |
+| Quickstart guide | [zeam-api.md/quickstart](https://zeam-api.md/quickstart)                    |
+| Status page | [status.zeam.app](https://status.zeam.app)                                  |
+| Security policy | [SECURITY.md](https://github.com/ZeamMoney/.github/blob/main/SECURITY.md)   |
 
 ## On GitHub
 
